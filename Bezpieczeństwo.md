@@ -9,4 +9,4 @@ Ochrona, która może znacznie zmniejszyć ryzyko i wpływ ataków XSS. Polityka
  - `Content-Security-Policy: script-src 'self' https://apis.google.com`
  Na przykład przycisk Google +1
 
-Patrz: (https://developers.google.com/web/fundamentals/security/csp)
+Patrz: https://developers.google.com/web/fundamentals/security/csp
